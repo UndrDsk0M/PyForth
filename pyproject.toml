@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyforth"
+version = "0.1.0"
+description = "Embeddable Forth+ interpreter"
+requires-python = ">=3.11"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [{name = "UndrDsk0M"}]
+
+[project.scripts]
+pyforth = "pyforth.cli:main"
+
+[tool.setuptools]
+packages = ["pyforth"]

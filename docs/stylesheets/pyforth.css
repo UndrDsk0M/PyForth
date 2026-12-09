@@ -1,0 +1,11 @@
+:root {
+  --md-primary-fg-color: #263648;
+  --md-accent-fg-color: #ae3c19;
+  --md-typeset-a-color: #285d86;
+  --md-code-bg-color: #f2f4f5;
+}
+.md-header, .md-tabs { background-color: #263648; }
+.md-typeset h1, .md-typeset h2 { color: #233449; font-weight: 650; letter-spacing: -.03em; }
+.md-typeset h1 { font-size: 2.25em; }
+.md-typeset pre > code { border-left: .18rem solid #c96b43; border-radius: .12rem; }
+.md-typeset table:not([class]) th { background: #edf1f4; }

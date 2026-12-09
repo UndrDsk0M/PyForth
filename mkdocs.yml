@@ -1,0 +1,38 @@
+site_name: PyForth
+site_description: Learn to write stack-based programs and embed the PyForth interpreter in Python.
+site_url: https://undrdsk0m.github.io/PyForth/
+repo_url: https://github.com/UndrDsk0M/PyForth
+repo_name: UndrDsk0M/PyForth
+theme:
+  name: material
+  font: false
+  icon:
+    logo: material/layers-triple
+  palette:
+    primary: indigo
+    accent: deep orange
+  features:
+    - navigation.tabs
+    - navigation.footer
+    - content.code.copy
+extra_css:
+  - stylesheets/pyforth.css
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences
+nav:
+  - Overview: index.md
+  - Tutorial:
+      - First program: tutorial/first-program.md
+      - Reading the stack: tutorial/stack.md
+      - Words and control flow: tutorial/words.md
+      - Working with records: tutorial/records.md
+      - Embedding in Python: tutorial/embedding.md
+      - Sharing a module: tutorial/modules.md
+  - Reference:
+      - Language and words: reference/language.md
+      - Python API: reference/api.md
+      - Errors and limits: reference/errors.md
